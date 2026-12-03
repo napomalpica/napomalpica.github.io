@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Napoleón Malpica | Biologist & Environmental Professional</title>
+    <title>Napo Malpica | Géomatique, SIG & Gestion de l'Environnement</title>
+    <meta name="description" content="Napo Malpica — Biologiste, M.Sc. Gestion de l'Environnement (USMB). Géomatique, SIG (QGIS, ArcGIS, Google Earth Engine), analyse de données (Python, R, Power BI) et projets socio-environnementaux. Paris, France.">
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Inter -->
@@ -28,15 +29,27 @@
             -webkit-font-smoothing: antialiased;
         }
         .card-shadow {
-            box-shadow: 0 10px 30px -5px rgba(15, 23, 42, 0.04), 0 4px 12px -2px rgba(15, 23, 42, 0.02);
+            box-shadow: 0 10px 30px -5px rgba(15, 23, 42, 0.05), 0 4px 12px -2px rgba(15, 23, 42, 0.03);
         }
     </style>
 </head>
 <body class="bg-[#F8FAFC] text-[#0F172A] min-h-screen flex flex-col justify-center items-center p-4 sm:p-6 selection:bg-slate-900 selection:text-white">
 
     <!-- Main Business Card -->
-    <main class="bg-white w-full max-w-[380px] rounded-2xl border border-slate-200/80 card-shadow p-6 sm:p-8 my-auto">
-        
+    <main class="bg-white w-full max-w-[420px] rounded-2xl border border-slate-200/80 card-shadow p-6 sm:p-8 my-auto">
+
+        <!-- Language Switcher -->
+        <div class="flex justify-end mb-2">
+            <div class="inline-flex items-center rounded-lg bg-slate-100 p-0.5 border border-slate-200/80" role="group" aria-label="Language selector">
+                <button id="btn-fr" onclick="setLang('fr')" class="px-2.5 py-1 text-[11px] font-semibold rounded-md transition-all bg-white text-slate-900 shadow-xs">
+                    FR
+                </button>
+                <button id="btn-en" onclick="setLang('en')" class="px-2.5 py-1 text-[11px] font-semibold rounded-md transition-all text-slate-500 hover:text-slate-800">
+                    EN
+                </button>
+            </div>
+        </div>
+
         <!-- Header / Profile Section -->
         <div class="flex flex-col items-center text-center">
             <!-- Minimalist Avatar -->
@@ -46,10 +59,10 @@
 
             <!-- Name & Role -->
             <h1 class="text-xl font-bold tracking-tight text-[#0F172A]">
-                Napoleón Malpica
+                Napo Malpica
             </h1>
-            <p class="text-sm font-medium text-[#475569] mt-0.5">
-                Biologist & Environmental Professional
+            <p id="role-text" class="text-sm font-medium text-[#475569] mt-0.5">
+                Géomatique, SIG &amp; Gestion de l'Environnement
             </p>
 
             <!-- Location Badge -->
@@ -58,12 +71,12 @@
                     <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
                     <circle cx="12" cy="10" r="3"/>
                 </svg>
-                <span>Paris, France</span>
+                <span id="location-text">Paris (Île-de-France), France</span>
             </div>
 
             <!-- Short Bio -->
-            <p class="text-[13px] text-[#64748B] leading-relaxed mt-4">
-                Biologist with 10 years of experience in environmental management. Passionate about spatial data (GIS), circular economy, and data-driven sustainability.
+            <p id="bio-text" class="text-[13px] text-[#64748B] leading-relaxed mt-4">
+                Biologiste et titulaire d'un M.Sc. en Gestion de l'Environnement (Université Savoie Mont Blanc), avec 10 ans d'expérience en gestion environnementale. Analyse spatiale (QGIS, ArcGIS, Google Earth Engine), analyse de données (Python, R, Power BI) et économie circulaire.
             </p>
         </div>
 
@@ -72,7 +85,7 @@
 
         <!-- Links & Contact List -->
         <div class="space-y-2.5">
-            
+
             <!-- Email Button -->
             <div class="group flex items-center justify-between bg-slate-50/80 hover:bg-slate-100/90 border border-slate-200/80 rounded-xl px-3.5 py-2.5 transition-all">
                 <a href="mailto:napomalpica@gmail.com" class="flex items-center gap-3 flex-1 min-w-0">
@@ -83,11 +96,11 @@
                         </svg>
                     </div>
                     <div class="text-left truncate">
-                        <div class="text-[11px] font-medium text-slate-400 leading-none mb-1">Email</div>
+                        <div id="label-email" class="text-[11px] font-medium text-slate-400 leading-none mb-1">E-mail</div>
                         <div class="text-xs sm:text-[13px] font-medium text-slate-800 truncate">napomalpica@gmail.com</div>
                     </div>
                 </a>
-                <button onclick="copyText('napomalpica@gmail.com', 'Email copied')" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-white/80 transition shrink-0 ml-2" title="Copy email">
+                <button id="copy-email-btn" onclick="copyText('napomalpica@gmail.com', 'email')" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-white/80 transition shrink-0 ml-2" title="Copier l'e-mail">
                     <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                         <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
                         <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
@@ -97,18 +110,18 @@
 
             <!-- Phone Button -->
             <div class="group flex items-center justify-between bg-slate-50/80 hover:bg-slate-100/90 border border-slate-200/80 rounded-xl px-3.5 py-2.5 transition-all">
-                <a href="tel:+330745689091" class="flex items-center gap-3 flex-1 min-w-0">
+                <a href="tel:+33745689091" class="flex items-center gap-3 flex-1 min-w-0">
                     <div class="w-8 h-8 rounded-lg bg-white border border-slate-200/70 flex items-center justify-center text-slate-700 shrink-0 shadow-2xs">
                         <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
                         </svg>
                     </div>
                     <div class="text-left truncate">
-                        <div class="text-[11px] font-medium text-slate-400 leading-none mb-1">Phone</div>
+                        <div id="label-phone" class="text-[11px] font-medium text-slate-400 leading-none mb-1">Téléphone</div>
                         <div class="text-xs sm:text-[13px] font-medium text-slate-800 truncate">+33 7 45 68 90 91</div>
                     </div>
                 </a>
-                <button onclick="copyText('+33745689091', 'Phone copied')" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-white/80 transition shrink-0 ml-2" title="Copy phone">
+                <button id="copy-phone-btn" onclick="copyText('+33745689091', 'phone')" class="p-1.5 rounded-lg text-slate-400 hover:text-slate-700 hover:bg-white/80 transition shrink-0 ml-2" title="Copier le numéro">
                     <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                         <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
                         <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
@@ -120,14 +133,13 @@
             <a href="https://www.linkedin.com/in/napole%C3%B3n-malpica-3355a512b/" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between bg-slate-50/80 hover:bg-slate-100/90 border border-slate-200/80 rounded-xl px-3.5 py-2.5 transition-all">
                 <div class="flex items-center gap-3 min-w-0">
                     <div class="w-8 h-8 rounded-lg bg-white border border-slate-200/70 flex items-center justify-center shrink-0 shadow-2xs">
-                        <!-- Official LinkedIn SVG (#0A66C2) -->
                         <svg class="w-4 h-4 text-[#0A66C2] fill-current" viewBox="0 0 24 24">
                             <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
                         </svg>
                     </div>
                     <div class="text-left truncate">
                         <div class="text-xs sm:text-[13px] font-medium text-slate-800">LinkedIn</div>
-                        <div class="text-[11px] text-slate-400 truncate">/in/napoleón-malpica</div>
+                        <div class="text-[11px] text-slate-400 truncate">Napo Malpica</div>
                     </div>
                 </div>
                 <svg class="w-4 h-4 text-slate-400 group-hover:text-slate-700 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform shrink-0 ml-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -140,7 +152,6 @@
             <a href="https://github.com/napomalpica" target="_blank" rel="noopener noreferrer" class="group flex items-center justify-between bg-slate-50/80 hover:bg-slate-100/90 border border-slate-200/80 rounded-xl px-3.5 py-2.5 transition-all">
                 <div class="flex items-center gap-3 min-w-0">
                     <div class="w-8 h-8 rounded-lg bg-white border border-slate-200/70 flex items-center justify-center shrink-0 shadow-2xs">
-                        <!-- Official GitHub SVG (#181717) -->
                         <svg class="w-4 h-4 text-[#181717] fill-current" viewBox="0 0 24 24">
                             <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/>
                         </svg>
@@ -158,6 +169,47 @@
 
         </div>
 
+        <!-- Divider -->
+        <div class="h-px bg-slate-100 my-6"></div>
+
+        <!-- Selected Projects -->
+        <div>
+            <h2 id="projects-heading" class="text-[11px] font-semibold uppercase tracking-wider text-slate-400 mb-3">
+                Projets sélectionnés
+            </h2>
+            <div class="space-y-2.5">
+                <a href="https://github.com/napomalpica/urban-heat-island-analytics" target="_blank" rel="noopener noreferrer" class="group block bg-slate-50/80 hover:bg-slate-100/90 border border-slate-200/80 rounded-xl px-3.5 py-3 transition-all">
+                    <div class="flex items-start justify-between gap-2">
+                        <div class="text-xs sm:text-[13px] font-semibold text-slate-800 group-hover:text-slate-950" id="proj1-title">
+                            Observatoire des Îlots de Chaleur Urbains (Paris)
+                        </div>
+                        <svg class="w-3.5 h-3.5 text-slate-400 group-hover:text-slate-700 shrink-0 mt-0.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17 17 7"/>
+                            <path d="M7 7h10v10"/>
+                        </svg>
+                    </div>
+                    <p id="proj1-desc" class="text-[11.5px] text-slate-500 mt-1 leading-snug">
+                        Landsat 8/9, Sentinel-2, ERA5-Land &amp; WorldPop · Python, GEE, Streamlit
+                    </p>
+                </a>
+
+                <a href="https://github.com/napomalpica/Kayapo_Territory" target="_blank" rel="noopener noreferrer" class="group block bg-slate-50/80 hover:bg-slate-100/90 border border-slate-200/80 rounded-xl px-3.5 py-3 transition-all">
+                    <div class="flex items-start justify-between gap-2">
+                        <div class="text-xs sm:text-[13px] font-semibold text-slate-800 group-hover:text-slate-950" id="proj2-title">
+                            Territoire Kayapó — Indice de difficulté du terrain
+                        </div>
+                        <svg class="w-3.5 h-3.5 text-slate-400 group-hover:text-slate-700 shrink-0 mt-0.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17 17 7"/>
+                            <path d="M7 7h10v10"/>
+                        </svg>
+                    </div>
+                    <p id="proj2-desc" class="text-[11.5px] text-slate-500 mt-1 leading-snug">
+                        Modélisation 90 m (SRTM, Sentinel-1/2, JRC GSW) · Google Earth Engine, QGIS
+                    </p>
+                </a>
+            </div>
+        </div>
+
         <!-- Bottom Action: Save Contact (vCard) -->
         <div class="mt-6">
             <button onclick="downloadVCard()" class="w-full bg-slate-900 hover:bg-slate-800 active:scale-[0.99] text-white rounded-xl py-3 px-4 text-xs sm:text-[13px] font-medium flex items-center justify-center gap-2 transition-all shadow-xs">
@@ -167,7 +219,7 @@
                     <line x1="19" x2="19" y1="8" y2="14"/>
                     <line x1="22" x2="16" y1="11" y2="11"/>
                 </svg>
-                <span>Save Contact (vCard)</span>
+                <span id="vcard-btn-text">Enregistrer le contact (vCard)</span>
             </button>
         </div>
 
@@ -178,11 +230,110 @@
         <svg class="w-3.5 h-3.5 text-slate-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <polyline points="20 6 9 17 4 12"/>
         </svg>
-        <span id="toast-message">Copied</span>
+        <span id="toast-message">Copié</span>
     </div>
 
     <script>
-        function copyText(text, message) {
+        const CONTENT = {
+            fr: {
+                pageTitle: "Napo Malpica | Géomatique, SIG & Gestion de l'Environnement",
+                role: "Géomatique, SIG & Gestion de l'Environnement",
+                location: "Paris (Île-de-France), France",
+                bio: "Biologiste et titulaire d'un M.Sc. en Gestion de l'Environnement (Université Savoie Mont Blanc), avec 10 ans d'expérience en gestion environnementale. Analyse spatiale (QGIS, ArcGIS, Google Earth Engine), analyse de données (Python, R, Power BI) et économie circulaire.",
+                emailLabel: "E-mail",
+                phoneLabel: "Téléphone",
+                copyEmailTitle: "Copier l'e-mail",
+                copyPhoneTitle: "Copier le numéro",
+                emailCopied: "E-mail copié",
+                phoneCopied: "Numéro copié",
+                copyError: "Copie impossible",
+                projectsHeading: "Projets sélectionnés",
+                proj1Title: "Observatoire des Îlots de Chaleur Urbains (Paris)",
+                proj1Desc: "Landsat 8/9, Sentinel-2, ERA5-Land & WorldPop · Python, GEE, Streamlit",
+                proj2Title: "Territoire Kayapó — Indice de difficulté du terrain",
+                proj2Desc: "Modélisation 90 m (SRTM, Sentinel-1/2, JRC GSW) · Google Earth Engine, QGIS",
+                vcardBtn: "Enregistrer le contact (vCard)",
+                vcardDownloaded: "Fiche contact téléchargée",
+                vcardTitle: "Géomatique, SIG & Gestion de l'Environnement",
+                vcardNote: "Biologiste, M.Sc. Gestion de l'Environnement (USMB). 10 ans d'expérience : SIG (QGIS, ArcGIS, GEE), analyse de données (Python, R, Power BI) et économie circulaire."
+            },
+            en: {
+                pageTitle: "Napo Malpica | Geomatics, GIS & Environmental Management",
+                role: "Geomatics, GIS & Environmental Management",
+                location: "Paris (Île-de-France), France",
+                bio: "Biologist with an M.Sc. in Environmental Management (Université Savoie Mont Blanc) and 10 years of experience in environmental management. Focused on spatial analysis (QGIS, ArcGIS, Google Earth Engine), data analysis (Python, R, Power BI), and circular economy.",
+                emailLabel: "Email",
+                phoneLabel: "Phone",
+                copyEmailTitle: "Copy email",
+                copyPhoneTitle: "Copy phone",
+                emailCopied: "Email copied",
+                phoneCopied: "Phone copied",
+                copyError: "Unable to copy",
+                projectsHeading: "Selected Projects",
+                proj1Title: "Urban Heat Island (UHI) Observatory — Paris",
+                proj1Desc: "Landsat 8/9, Sentinel-2, ERA5-Land & WorldPop · Python, GEE, Streamlit",
+                proj2Title: "Kayapó Territory — Terrain Difficulty Index",
+                proj2Desc: "90 m modeling (SRTM, Sentinel-1/2, JRC GSW) · Google Earth Engine, QGIS",
+                vcardBtn: "Save Contact (vCard)",
+                vcardDownloaded: "Contact file downloaded",
+                vcardTitle: "Geomatics, GIS & Environmental Management",
+                vcardNote: "Biologist, M.Sc. Environmental Management (USMB). 10 years of experience: GIS (QGIS, ArcGIS, GEE), data analysis (Python, R, Power BI), and circular economy."
+            }
+        };
+
+        let currentLang = 'fr';
+
+        function setLang(lang) {
+            currentLang = lang;
+            const t = CONTENT[lang];
+            document.documentElement.lang = lang;
+            document.title = t.pageTitle;
+            document.getElementById('role-text').textContent = t.role;
+            document.getElementById('location-text').textContent = t.location;
+            document.getElementById('bio-text').textContent = t.bio;
+            document.getElementById('label-email').textContent = t.emailLabel;
+            document.getElementById('label-phone').textContent = t.phoneLabel;
+            document.getElementById('copy-email-btn').title = t.copyEmailTitle;
+            document.getElementById('copy-phone-btn').title = t.copyPhoneTitle;
+            document.getElementById('projects-heading').textContent = t.projectsHeading;
+            document.getElementById('proj1-title').textContent = t.proj1Title;
+            document.getElementById('proj1-desc').textContent = t.proj1Desc;
+            document.getElementById('proj2-title').textContent = t.proj2Title;
+            document.getElementById('proj2-desc').textContent = t.proj2Desc;
+            document.getElementById('vcard-btn-text').textContent = t.vcardBtn;
+
+            const activeClasses = ['bg-white', 'text-slate-900', 'shadow-xs'];
+            const inactiveClasses = ['text-slate-500', 'hover:text-slate-800'];
+            const btnFr = document.getElementById('btn-fr');
+            const btnEn = document.getElementById('btn-en');
+
+            if (lang === 'fr') {
+                btnFr.classList.add(...activeClasses);
+                btnFr.classList.remove(...inactiveClasses);
+                btnEn.classList.remove(...activeClasses);
+                btnEn.classList.add(...inactiveClasses);
+            } else {
+                btnEn.classList.add(...activeClasses);
+                btnEn.classList.remove(...inactiveClasses);
+                btnFr.classList.remove(...activeClasses);
+                btnFr.classList.add(...inactiveClasses);
+            }
+        }
+
+        function copyText(text, type) {
+            const t = CONTENT[currentLang];
+            const successMsg = type === 'email' ? t.emailCopied : t.phoneCopied;
+
+            if (navigator.clipboard && window.isSecureContext) {
+                navigator.clipboard.writeText(text)
+                    .then(() => showToast(successMsg))
+                    .catch(() => fallbackCopy(text, successMsg, t.copyError));
+            } else {
+                fallbackCopy(text, successMsg, t.copyError);
+            }
+        }
+
+        function fallbackCopy(text, successMsg, errorMsg) {
             const textarea = document.createElement('textarea');
             textarea.value = text;
             textarea.style.position = 'fixed';
@@ -191,9 +342,9 @@
             textarea.select();
             try {
                 document.execCommand('copy');
-                showToast(message);
+                showToast(successMsg);
             } catch (err) {
-                showToast('Unable to copy');
+                showToast(errorMsg);
             }
             document.body.removeChild(textarea);
         }
@@ -211,18 +362,20 @@
         }
 
         function downloadVCard() {
+            const t = CONTENT[currentLang];
             const vcard = [
                 'BEGIN:VCARD',
                 'VERSION:3.0',
-                'N:Malpica;Napoleón;;;',
-                'FN:Napoleón Malpica',
-                'TITLE:Biologist & Environmental Professional',
-                'TEL;TYPE=CELL,VOICE:+330745689091',
+                'N:Malpica;Napo;;;',
+                'FN:Napo Malpica',
+                `TITLE:${t.vcardTitle}`,
+                'TEL;TYPE=CELL,VOICE:+33745689091',
                 'EMAIL;TYPE=INTERNET,PREF:napomalpica@gmail.com',
+                'URL:https://napomalpica.github.io',
                 'URL:https://www.linkedin.com/in/napole%C3%B3n-malpica-3355a512b/',
                 'URL:https://github.com/napomalpica',
                 'ADR;TYPE=HOME:;;Paris;Île-de-France;;France',
-                'NOTE:Biologist with 10 years of experience in environmental management. Passionate about spatial data (GIS), circular economy, and data-driven sustainability.',
+                `NOTE:${t.vcardNote}`,
                 'END:VCARD'
             ].join('\n');
 
@@ -230,12 +383,12 @@
             const url = URL.createObjectURL(blob);
             const link = document.createElement('a');
             link.href = url;
-            link.setAttribute('download', 'Napoleon_Malpica.vcf');
+            link.setAttribute('download', 'Napo_Malpica.vcf');
             document.body.appendChild(link);
             link.click();
             document.body.removeChild(link);
             URL.revokeObjectURL(url);
-            showToast('Contact file downloaded');
+            showToast(t.vcardDownloaded);
         }
     </script>
 </body>
