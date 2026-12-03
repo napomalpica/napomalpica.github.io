@@ -18,7 +18,7 @@ Minimalist bilingual (**FR / EN**) digital contact card and portfolio hub hosted
 - **Location:** Paris Region (Île-de-France), France.
 
 ### Contact
-- **LinkedIn:** [Napoleón Malpica](https://www.linkedin.com/in/napole%C3%B3n-malpica-3355a512b/)
+- **LinkedIn:** [Napo Malpica](https://www.linkedin.com/in/napole%C3%B3n-malpica-3355a512b/)
 - **Email:** [napomalpica@gmail.com](mailto:napomalpica@gmail.com)
 
 ---
@@ -37,5 +37,5 @@ Tarjeta de contacto digital minimalista bilingüe (**FR / EN**) alojada en GitHu
 - **Ubicación:** Región de París (Île-de-France), Francia.
 
 ### Contacto
-- **LinkedIn:** [Napoleón Malpica](https://www.linkedin.com/in/napole%C3%B3n-malpica-3355a512b/)
+- **LinkedIn:** [Napo Malpica](https://www.linkedin.com/in/napole%C3%B3n-malpica-3355a512b/)
 - **Correo electrónico:** [napomalpica@gmail.com](mailto:napomalpica@gmail.com)
