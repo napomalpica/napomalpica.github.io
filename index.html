@@ -76,7 +76,7 @@
 
             <!-- Short Bio -->
             <p id="bio-text" class="text-[13px] text-[#64748B] leading-relaxed mt-4">
-                Biologiste et titulaire d'un M.Sc. en Gestion de l'Environnement (Université Savoie Mont Blanc), avec 10 ans d'expérience en gestion environnementale. Analyse spatiale (QGIS, ArcGIS, Google Earth Engine), analyse de données (Python, R, Power BI) et économie circulaire.
+                Biologiste et titulaire d'un M.Sc. en Gestion de l'Environnement (Université Savoie Mont Blanc), avec 10 ans d'expérience en gestion environnementale. Analyse spatiale (QGIS, ArcGIS, Google Earth Engine, PostGIS), analyse de données (Python, R, Power BI) et économie circulaire.
             </p>
         </div>
 
@@ -208,6 +208,21 @@
                     </p>
                 </a>
 
+                <a href="https://napomalpica.github.io/zan-land-consumption-france/" target="_blank" rel="noopener noreferrer" class="group block bg-slate-50/80 hover:bg-slate-100/90 border border-slate-200/80 rounded-xl px-3.5 py-3 transition-all">
+                    <div class="flex items-start justify-between gap-2">
+                        <div class="text-xs sm:text-[13px] font-semibold text-slate-800 group-hover:text-slate-950" id="projZan-title">
+                            Observatoire ZAN — Île-de-France (App en ligne)
+                        </div>
+                        <svg class="w-3.5 h-3.5 text-slate-400 group-hover:text-slate-700 shrink-0 mt-0.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17 17 7"/>
+                            <path d="M7 7h10v10"/>
+                        </svg>
+                    </div>
+                    <p id="projZan-desc" class="text-[11.5px] text-slate-500 mt-1 leading-snug">
+                        Cerema, Cartofriches &amp; IGN Géoplateforme · PostGIS, GeoPandas, Leaflet
+                    </p>
+                </a>
+
                 <a href="https://github.com/napomalpica/Kayapo_Territory" target="_blank" rel="noopener noreferrer" class="group block bg-slate-50/80 hover:bg-slate-100/90 border border-slate-200/80 rounded-xl px-3.5 py-3 transition-all">
                     <div class="flex items-start justify-between gap-2">
                         <div class="text-xs sm:text-[13px] font-semibold text-slate-800 group-hover:text-slate-950" id="proj2-title">
@@ -254,7 +269,7 @@
                 pageTitle: "Napo Malpica | Géomatique, SIG & Gestion de l'Environnement",
                 role: "Géomatique, SIG & Gestion de l'Environnement",
                 location: "Paris (Île-de-France), France",
-                bio: "Biologiste et titulaire d'un M.Sc. en Gestion de l'Environnement (Université Savoie Mont Blanc), avec 10 ans d'expérience en gestion environnementale. Analyse spatiale (QGIS, ArcGIS, Google Earth Engine), analyse de données (Python, R, Power BI) et économie circulaire.",
+                bio: "Biologiste et titulaire d'un M.Sc. en Gestion de l'Environnement (Université Savoie Mont Blanc), avec 10 ans d'expérience en gestion environnementale. Analyse spatiale (QGIS, ArcGIS, Google Earth Engine, PostGIS), analyse de données (Python, R, Power BI) et économie circulaire.",
                 emailLabel: "E-mail",
                 phoneLabel: "Téléphone",
                 copyEmailTitle: "Copier l'e-mail",
@@ -267,18 +282,20 @@
                 proj0Desc: "Projet principal dédié à l'exploration de la flore du Venezuela",
                 proj1Title: "Observatoire des Îlots de Chaleur Urbains (Paris)",
                 proj1Desc: "Landsat 8/9, Sentinel-2, ERA5-Land & WorldPop · Python, GEE, Streamlit",
+                projZanTitle: "Observatoire ZAN — Île-de-France (App en ligne)",
+                projZanDesc: "Cerema, Cartofriches & IGN Géoplateforme · PostGIS, GeoPandas, Leaflet",
                 proj2Title: "Territoire Kayapó — Indice de difficulté du terrain",
                 proj2Desc: "Modélisation 90 m (SRTM, Sentinel-1/2, JRC GSW) · Google Earth Engine, QGIS",
                 vcardBtn: "Enregistrer le contact (vCard)",
                 vcardDownloaded: "Fiche contact téléchargée",
                 vcardTitle: "Géomatique, SIG & Gestion de l'Environnement",
-                vcardNote: "Biologiste, M.Sc. Gestion de l'Environnement (USMB). 10 ans d'expérience : SIG (QGIS, ArcGIS, GEE), analyse de données (Python, R, Power BI) et économie circulaire."
+                vcardNote: "Biologiste, M.Sc. Gestion de l'Environnement (USMB). 10 ans d'expérience : SIG (QGIS, ArcGIS, GEE, PostGIS), analyse de données (Python, R, Power BI) et économie circulaire."
             },
             en: {
                 pageTitle: "Napo Malpica | Geomatics, GIS & Environmental Management",
                 role: "Geomatics, GIS & Environmental Management",
                 location: "Paris (Île-de-France), France",
-                bio: "Biologist with an M.Sc. in Environmental Management (Université Savoie Mont Blanc) and 10 years of experience in environmental management. Focused on spatial analysis (QGIS, ArcGIS, Google Earth Engine), data analysis (Python, R, Power BI), and circular economy.",
+                bio: "Biologist with an M.Sc. in Environmental Management (Université Savoie Mont Blanc) and 10 years of experience in environmental management. Focused on spatial analysis (QGIS, ArcGIS, Google Earth Engine, PostGIS), data analysis (Python, R, Power BI), and circular economy.",
                 emailLabel: "Email",
                 phoneLabel: "Phone",
                 copyEmailTitle: "Copy email",
@@ -291,12 +308,14 @@
                 proj0Desc: "Flagship project dedicated to exploring the flora of Venezuela",
                 proj1Title: "Urban Heat Island (UHI) Observatory — Paris",
                 proj1Desc: "Landsat 8/9, Sentinel-2, ERA5-Land & WorldPop · Python, GEE, Streamlit",
+                projZanTitle: "ZAN Observatory — Île-de-France (Live App)",
+                projZanDesc: "Cerema, Cartofriches & IGN Géoplateforme · PostGIS, GeoPandas, Leaflet",
                 proj2Title: "Kayapó Territory — Terrain Difficulty Index",
                 proj2Desc: "90 m modeling (SRTM, Sentinel-1/2, JRC GSW) · Google Earth Engine, QGIS",
                 vcardBtn: "Save Contact (vCard)",
                 vcardDownloaded: "Contact file downloaded",
                 vcardTitle: "Geomatics, GIS & Environmental Management",
-                vcardNote: "Biologist, M.Sc. Environmental Management (USMB). 10 years of experience: GIS (QGIS, ArcGIS, GEE), data analysis (Python, R, Power BI), and circular economy."
+                vcardNote: "Biologist, M.Sc. Environmental Management (USMB). 10 years of experience: GIS (QGIS, ArcGIS, GEE, PostGIS), data analysis (Python, R, Power BI), and circular economy."
             }
         };
 
@@ -319,6 +338,8 @@
             document.getElementById('proj0-desc').textContent = t.proj0Desc;
             document.getElementById('proj1-title').textContent = t.proj1Title;
             document.getElementById('proj1-desc').textContent = t.proj1Desc;
+            document.getElementById('projZan-title').textContent = t.projZanTitle;
+            document.getElementById('projZan-desc').textContent = t.projZanDesc;
             document.getElementById('proj2-title').textContent = t.proj2Title;
             document.getElementById('proj2-desc').textContent = t.proj2Desc;
             document.getElementById('vcard-btn-text').textContent = t.vcardBtn;
