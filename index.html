@@ -178,6 +178,21 @@
                 Projets sélectionnés
             </h2>
             <div class="space-y-2.5">
+                <a href="https://github.com/napomalpica/flora-venezuela-explorer" target="_blank" rel="noopener noreferrer" class="group block bg-slate-50/80 hover:bg-slate-100/90 border border-slate-200/80 rounded-xl px-3.5 py-3 transition-all">
+                    <div class="flex items-start justify-between gap-2">
+                        <div class="text-xs sm:text-[13px] font-semibold text-slate-800 group-hover:text-slate-950" id="proj0-title">
+                            Flora Venezuela Explorer
+                        </div>
+                        <svg class="w-3.5 h-3.5 text-slate-400 group-hover:text-slate-700 shrink-0 mt-0.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17 17 7"/>
+                            <path d="M7 7h10v10"/>
+                        </svg>
+                    </div>
+                    <p id="proj0-desc" class="text-[11.5px] text-slate-500 mt-1 leading-snug">
+                        Projet principal dédié à l'exploration de la flore du Venezuela
+                    </p>
+                </a>
+
                 <a href="https://github.com/napomalpica/urban-heat-island-analytics" target="_blank" rel="noopener noreferrer" class="group block bg-slate-50/80 hover:bg-slate-100/90 border border-slate-200/80 rounded-xl px-3.5 py-3 transition-all">
                     <div class="flex items-start justify-between gap-2">
                         <div class="text-xs sm:text-[13px] font-semibold text-slate-800 group-hover:text-slate-950" id="proj1-title">
@@ -248,6 +263,8 @@
                 phoneCopied: "Numéro copié",
                 copyError: "Copie impossible",
                 projectsHeading: "Projets sélectionnés",
+                proj0Title: "Flora Venezuela Explorer",
+                proj0Desc: "Projet principal dédié à l'exploration de la flore du Venezuela",
                 proj1Title: "Observatoire des Îlots de Chaleur Urbains (Paris)",
                 proj1Desc: "Landsat 8/9, Sentinel-2, ERA5-Land & WorldPop · Python, GEE, Streamlit",
                 proj2Title: "Territoire Kayapó — Indice de difficulté du terrain",
@@ -270,6 +287,8 @@
                 phoneCopied: "Phone copied",
                 copyError: "Unable to copy",
                 projectsHeading: "Selected Projects",
+                proj0Title: "Flora Venezuela Explorer",
+                proj0Desc: "Flagship project dedicated to exploring the flora of Venezuela",
                 proj1Title: "Urban Heat Island (UHI) Observatory — Paris",
                 proj1Desc: "Landsat 8/9, Sentinel-2, ERA5-Land & WorldPop · Python, GEE, Streamlit",
                 proj2Title: "Kayapó Territory — Terrain Difficulty Index",
@@ -296,6 +315,8 @@
             document.getElementById('copy-email-btn').title = t.copyEmailTitle;
             document.getElementById('copy-phone-btn').title = t.copyPhoneTitle;
             document.getElementById('projects-heading').textContent = t.projectsHeading;
+            document.getElementById('proj0-title').textContent = t.proj0Title;
+            document.getElementById('proj0-desc').textContent = t.proj0Desc;
             document.getElementById('proj1-title').textContent = t.proj1Title;
             document.getElementById('proj1-desc').textContent = t.proj1Desc;
             document.getElementById('proj2-title').textContent = t.proj2Title;
