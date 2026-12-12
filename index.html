@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Napo Malpica | Géomatique, SIG & Gestion de l'Environnement</title>
-    <meta name="description" content="Napo Malpica — Biologiste, M.Sc. Gestion de l'Environnement (USMB). Géomatique, SIG (QGIS, ArcGIS, Google Earth Engine), analyse de données (Python, R, Power BI) et projets socio-environnementaux. Paris, France.">
+    <meta name="description" content="Napo Malpica — Biologiste, M.Sc. Gestion de l'Environnement (USMB). Géomatique, SIG (QGIS, ArcGIS, PostGIS, Google Earth Engine) et analyse de données (Python, R, Power BI). Paris, France.">
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts: Inter -->
@@ -76,7 +76,7 @@
 
             <!-- Short Bio -->
             <p id="bio-text" class="text-[13px] text-[#64748B] leading-relaxed mt-4">
-                Biologiste et titulaire d'un M.Sc. en Gestion de l'Environnement (Université Savoie Mont Blanc), avec 10 ans d'expérience en gestion environnementale. Analyse spatiale (QGIS, ArcGIS, Google Earth Engine, PostGIS), analyse de données (Python, R, Power BI) et économie circulaire.
+                Biologiste et titulaire d'un M.Sc. en Gestion de l'Environnement (Université Savoie Mont Blanc), avec 10 ans d'expérience. SIG et bases spatiales (QGIS, ArcGIS, PostGIS, Google Earth Engine), analyse de données (Python, R, Power BI) et économie circulaire.
             </p>
         </div>
 
@@ -178,36 +178,6 @@
                 Projets sélectionnés
             </h2>
             <div class="space-y-2.5">
-                <a href="https://github.com/napomalpica/flora-venezuela-explorer" target="_blank" rel="noopener noreferrer" class="group block bg-slate-50/80 hover:bg-slate-100/90 border border-slate-200/80 rounded-xl px-3.5 py-3 transition-all">
-                    <div class="flex items-start justify-between gap-2">
-                        <div class="text-xs sm:text-[13px] font-semibold text-slate-800 group-hover:text-slate-950" id="proj0-title">
-                            Flora Venezuela Explorer
-                        </div>
-                        <svg class="w-3.5 h-3.5 text-slate-400 group-hover:text-slate-700 shrink-0 mt-0.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M7 17 17 7"/>
-                            <path d="M7 7h10v10"/>
-                        </svg>
-                    </div>
-                    <p id="proj0-desc" class="text-[11.5px] text-slate-500 mt-1 leading-snug">
-                        Projet principal dédié à l'exploration de la flore du Venezuela
-                    </p>
-                </a>
-
-                <a href="https://github.com/napomalpica/urban-heat-island-analytics" target="_blank" rel="noopener noreferrer" class="group block bg-slate-50/80 hover:bg-slate-100/90 border border-slate-200/80 rounded-xl px-3.5 py-3 transition-all">
-                    <div class="flex items-start justify-between gap-2">
-                        <div class="text-xs sm:text-[13px] font-semibold text-slate-800 group-hover:text-slate-950" id="proj1-title">
-                            Observatoire des Îlots de Chaleur Urbains (Paris)
-                        </div>
-                        <svg class="w-3.5 h-3.5 text-slate-400 group-hover:text-slate-700 shrink-0 mt-0.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M7 17 17 7"/>
-                            <path d="M7 7h10v10"/>
-                        </svg>
-                    </div>
-                    <p id="proj1-desc" class="text-[11.5px] text-slate-500 mt-1 leading-snug">
-                        Landsat 8/9, Sentinel-2, ERA5-Land &amp; WorldPop · Python, GEE, Streamlit
-                    </p>
-                </a>
-
                 <a href="https://napomalpica.github.io/zan-land-consumption-france/" target="_blank" rel="noopener noreferrer" class="group block bg-slate-50/80 hover:bg-slate-100/90 border border-slate-200/80 rounded-xl px-3.5 py-3 transition-all">
                     <div class="flex items-start justify-between gap-2">
                         <div class="text-xs sm:text-[13px] font-semibold text-slate-800 group-hover:text-slate-950" id="projZan-title">
@@ -219,14 +189,44 @@
                         </svg>
                     </div>
                     <p id="projZan-desc" class="text-[11.5px] text-slate-500 mt-1 leading-snug">
-                        Cerema, Cartofriches &amp; IGN Géoplateforme · PostGIS, GeoPandas, Leaflet
+                        1 266 communes, Cerema &amp; IGN · PostGIS, GeoPandas, Leaflet
+                    </p>
+                </a>
+
+                <a href="https://github.com/napomalpica/urban-heat-island-analytics" target="_blank" rel="noopener noreferrer" class="group block bg-slate-50/80 hover:bg-slate-100/90 border border-slate-200/80 rounded-xl px-3.5 py-3 transition-all">
+                    <div class="flex items-start justify-between gap-2">
+                        <div class="text-xs sm:text-[13px] font-semibold text-slate-800 group-hover:text-slate-950" id="proj1-title">
+                            Îlots de chaleur urbains — Paris (2016–2026)
+                        </div>
+                        <svg class="w-3.5 h-3.5 text-slate-400 group-hover:text-slate-700 shrink-0 mt-0.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17 17 7"/>
+                            <path d="M7 7h10v10"/>
+                        </svg>
+                    </div>
+                    <p id="proj1-desc" class="text-[11.5px] text-slate-500 mt-1 leading-snug">
+                        Landsat 8/9, Sentinel-2, ERA5-Land · Python, GEE, Streamlit, Power BI
+                    </p>
+                </a>
+
+                <a href="https://flora-venezuela-explorer.pages.dev" target="_blank" rel="noopener noreferrer" class="group block bg-slate-50/80 hover:bg-slate-100/90 border border-slate-200/80 rounded-xl px-3.5 py-3 transition-all">
+                    <div class="flex items-start justify-between gap-2">
+                        <div class="text-xs sm:text-[13px] font-semibold text-slate-800 group-hover:text-slate-950" id="proj0-title">
+                            Flora Vascular de Venezuela (App en ligne)
+                        </div>
+                        <svg class="w-3.5 h-3.5 text-slate-400 group-hover:text-slate-700 shrink-0 mt-0.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 17 17 7"/>
+                            <path d="M7 7h10v10"/>
+                        </svg>
+                    </div>
+                    <p id="proj0-desc" class="text-[11.5px] text-slate-500 mt-1 leading-snug">
+                        19 400+ espèces · GBIF, WCVP/POWO, Python, MapLibre GL
                     </p>
                 </a>
 
                 <a href="https://github.com/napomalpica/Kayapo_Territory" target="_blank" rel="noopener noreferrer" class="group block bg-slate-50/80 hover:bg-slate-100/90 border border-slate-200/80 rounded-xl px-3.5 py-3 transition-all">
                     <div class="flex items-start justify-between gap-2">
                         <div class="text-xs sm:text-[13px] font-semibold text-slate-800 group-hover:text-slate-950" id="proj2-title">
-                            Territoire Kayapó — Indice de difficulté du terrain
+                            Territoire Kayapó — Difficulté du terrain
                         </div>
                         <svg class="w-3.5 h-3.5 text-slate-400 group-hover:text-slate-700 shrink-0 mt-0.5 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                             <path d="M7 17 17 7"/>
@@ -234,7 +234,7 @@
                         </svg>
                     </div>
                     <p id="proj2-desc" class="text-[11.5px] text-slate-500 mt-1 leading-snug">
-                        Modélisation 90 m (SRTM, Sentinel-1/2, JRC GSW) · Google Earth Engine, QGIS
+                        Modèle 90 m (SRTM, Sentinel-1/2, JRC GSW) · GEE, QGIS
                     </p>
                 </a>
             </div>
@@ -269,7 +269,7 @@
                 pageTitle: "Napo Malpica | Géomatique, SIG & Gestion de l'Environnement",
                 role: "Géomatique, SIG & Gestion de l'Environnement",
                 location: "Paris (Île-de-France), France",
-                bio: "Biologiste et titulaire d'un M.Sc. en Gestion de l'Environnement (Université Savoie Mont Blanc), avec 10 ans d'expérience en gestion environnementale. Analyse spatiale (QGIS, ArcGIS, Google Earth Engine, PostGIS), analyse de données (Python, R, Power BI) et économie circulaire.",
+                bio: "Biologiste et titulaire d'un M.Sc. en Gestion de l'Environnement (Université Savoie Mont Blanc), avec 10 ans d'expérience. SIG et bases spatiales (QGIS, ArcGIS, PostGIS, Google Earth Engine), analyse de données (Python, R, Power BI) et économie circulaire.",
                 emailLabel: "E-mail",
                 phoneLabel: "Téléphone",
                 copyEmailTitle: "Copier l'e-mail",
@@ -278,24 +278,24 @@
                 phoneCopied: "Numéro copié",
                 copyError: "Copie impossible",
                 projectsHeading: "Projets sélectionnés",
-                proj0Title: "Flora Venezuela Explorer",
-                proj0Desc: "Projet principal dédié à l'exploration de la flore du Venezuela",
-                proj1Title: "Observatoire des Îlots de Chaleur Urbains (Paris)",
-                proj1Desc: "Landsat 8/9, Sentinel-2, ERA5-Land & WorldPop · Python, GEE, Streamlit",
                 projZanTitle: "Observatoire ZAN — Île-de-France (App en ligne)",
-                projZanDesc: "Cerema, Cartofriches & IGN Géoplateforme · PostGIS, GeoPandas, Leaflet",
-                proj2Title: "Territoire Kayapó — Indice de difficulté du terrain",
-                proj2Desc: "Modélisation 90 m (SRTM, Sentinel-1/2, JRC GSW) · Google Earth Engine, QGIS",
+                projZanDesc: "1 266 communes, Cerema & IGN · PostGIS, GeoPandas, Leaflet",
+                proj1Title: "Îlots de chaleur urbains — Paris (2016–2026)",
+                proj1Desc: "Landsat 8/9, Sentinel-2, ERA5-Land · Python, GEE, Streamlit, Power BI",
+                proj0Title: "Flora Vascular de Venezuela (App en ligne)",
+                proj0Desc: "19 400+ espèces · GBIF, WCVP/POWO, Python, MapLibre GL",
+                proj2Title: "Territoire Kayapó — Difficulté du terrain",
+                proj2Desc: "Modèle 90 m (SRTM, Sentinel-1/2, JRC GSW) · GEE, QGIS",
                 vcardBtn: "Enregistrer le contact (vCard)",
                 vcardDownloaded: "Fiche contact téléchargée",
                 vcardTitle: "Géomatique, SIG & Gestion de l'Environnement",
-                vcardNote: "Biologiste, M.Sc. Gestion de l'Environnement (USMB). 10 ans d'expérience : SIG (QGIS, ArcGIS, GEE, PostGIS), analyse de données (Python, R, Power BI) et économie circulaire."
+                vcardNote: "Biologiste, M.Sc. Gestion de l'Environnement (USMB). 10 ans d'expérience : SIG (QGIS, ArcGIS, PostGIS, GEE), analyse de données (Python, R, Power BI) et économie circulaire."
             },
             en: {
                 pageTitle: "Napo Malpica | Geomatics, GIS & Environmental Management",
                 role: "Geomatics, GIS & Environmental Management",
                 location: "Paris (Île-de-France), France",
-                bio: "Biologist with an M.Sc. in Environmental Management (Université Savoie Mont Blanc) and 10 years of experience in environmental management. Focused on spatial analysis (QGIS, ArcGIS, Google Earth Engine, PostGIS), data analysis (Python, R, Power BI), and circular economy.",
+                bio: "Biologist with an M.Sc. in Environmental Management (Université Savoie Mont Blanc) and 10 years of experience. GIS and spatial databases (QGIS, ArcGIS, PostGIS, Google Earth Engine), data analysis (Python, R, Power BI), and circular economy.",
                 emailLabel: "Email",
                 phoneLabel: "Phone",
                 copyEmailTitle: "Copy email",
@@ -304,18 +304,18 @@
                 phoneCopied: "Phone copied",
                 copyError: "Unable to copy",
                 projectsHeading: "Selected Projects",
-                proj0Title: "Flora Venezuela Explorer",
-                proj0Desc: "Flagship project dedicated to exploring the flora of Venezuela",
-                proj1Title: "Urban Heat Island (UHI) Observatory — Paris",
-                proj1Desc: "Landsat 8/9, Sentinel-2, ERA5-Land & WorldPop · Python, GEE, Streamlit",
                 projZanTitle: "ZAN Observatory — Île-de-France (Live App)",
-                projZanDesc: "Cerema, Cartofriches & IGN Géoplateforme · PostGIS, GeoPandas, Leaflet",
-                proj2Title: "Kayapó Territory — Terrain Difficulty Index",
-                proj2Desc: "90 m modeling (SRTM, Sentinel-1/2, JRC GSW) · Google Earth Engine, QGIS",
+                projZanDesc: "1,266 communes, Cerema & IGN · PostGIS, GeoPandas, Leaflet",
+                proj1Title: "Urban Heat Islands — Paris (2016–2026)",
+                proj1Desc: "Landsat 8/9, Sentinel-2, ERA5-Land · Python, GEE, Streamlit, Power BI",
+                proj0Title: "Flora Vascular de Venezuela (Live App)",
+                proj0Desc: "19,400+ species · GBIF, WCVP/POWO, Python, MapLibre GL",
+                proj2Title: "Kayapó Territory — Terrain Difficulty",
+                proj2Desc: "90 m model (SRTM, Sentinel-1/2, JRC GSW) · GEE, QGIS",
                 vcardBtn: "Save Contact (vCard)",
                 vcardDownloaded: "Contact file downloaded",
                 vcardTitle: "Geomatics, GIS & Environmental Management",
-                vcardNote: "Biologist, M.Sc. Environmental Management (USMB). 10 years of experience: GIS (QGIS, ArcGIS, GEE, PostGIS), data analysis (Python, R, Power BI), and circular economy."
+                vcardNote: "Biologist, M.Sc. Environmental Management (USMB). 10 years of experience: GIS (QGIS, ArcGIS, PostGIS, GEE), data analysis (Python, R, Power BI), and circular economy."
             }
         };
 
